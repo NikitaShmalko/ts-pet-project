@@ -1,0 +1,896 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\Никита\\ts_projects\\pet2\\playwright.config.ts",
+    "rootDir": "C:/Users/Никита/ts_projects/pet2/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 7
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "C:\\Users\\Никита\\ts_projects\\pet2\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
+        {
+          "outputFolder": "allure-results",
+          "detail": true,
+          "suiteTitle": false,
+          "environmentInfo": {
+            "node_version": "v22.18.0",
+            "os": "win32",
+            "os_version": {
+              "name": "node",
+              "lts": "Jod",
+              "sourceUrl": "https://nodejs.org/download/release/v22.18.0/node-v22.18.0.tar.gz",
+              "headersUrl": "https://nodejs.org/download/release/v22.18.0/node-v22.18.0-headers.tar.gz",
+              "libUrl": "https://nodejs.org/download/release/v22.18.0/win-x64/node.lib"
+            },
+            "cpu": "x64"
+          }
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/Никита/ts_projects/pet2/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 7
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Никита/ts_projects/pet2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Никита/ts_projects/pet2/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 7
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/Никита/ts_projects/pet2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Никита/ts_projects/pet2/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 7
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/Никита/ts_projects/pet2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Никита/ts_projects/pet2/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 7
+        },
+        "id": "Mobile Chrome",
+        "name": "Mobile Chrome",
+        "testDir": "C:/Users/Никита/ts_projects/pet2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Никита/ts_projects/pet2/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 7
+        },
+        "id": "Mobile Safari",
+        "name": "Mobile Safari",
+        "testDir": "C:/Users/Никита/ts_projects/pet2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Никита/ts_projects/pet2/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 7
+        },
+        "id": "Microsoft Edge",
+        "name": "Microsoft Edge",
+        "testDir": "C:/Users/Никита/ts_projects/pet2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Никита/ts_projects/pet2/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 7
+        },
+        "id": "Google Chrome",
+        "name": "Google Chrome",
+        "testDir": "C:/Users/Никита/ts_projects/pet2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 8,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "enterprise-demo.test.ts",
+      "file": "enterprise-demo.test.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Тест формы бесплатного демо Enterprise",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 535,
+                  "error": {
+                    "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor",
+                    "stack": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22",
+                    "location": {
+                      "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                      "column": 22,
+                      "line": 7
+                    },
+                    "snippet": "\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                        "column": 22,
+                        "line": 7
+                      },
+                      "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n\n\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-24T08:37:47.208Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-chromium\\video.webm"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                    "column": 22,
+                    "line": 7
+                  }
+                },
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 467,
+                  "error": {
+                    "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor",
+                    "stack": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22",
+                    "location": {
+                      "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                      "column": 22,
+                      "line": 7
+                    },
+                    "snippet": "\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                        "column": 22,
+                        "line": 7
+                      },
+                      "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n\n\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2025-08-24T08:37:49.294Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-chromium-retry1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-chromium-retry1\\video.webm"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-chromium-retry1\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                    "column": 22,
+                    "line": 7
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f48ad01fea0def76fe53-3299a1b129f6e557813f",
+          "file": "enterprise-demo.test.ts",
+          "line": 6,
+          "column": 5
+        },
+        {
+          "title": "Тест формы бесплатного демо Enterprise",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 22510,
+                  "error": {
+                    "message": "Error: browserContext.newPage: Target page, context or browser has been closed",
+                    "stack": "Error: browserContext.newPage: Target page, context or browser has been closed"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserContext.newPage: Target page, context or browser has been closed"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-24T08:37:47.243Z",
+                  "annotations": [],
+                  "attachments": []
+                },
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5341,
+                  "error": {
+                    "message": "Error: browserContext.newPage: Target page, context or browser has been closed",
+                    "stack": "Error: browserContext.newPage: Target page, context or browser has been closed"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserContext.newPage: Target page, context or browser has been closed"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2025-08-24T08:38:11.454Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-firefox-retry1\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f48ad01fea0def76fe53-17a8fdb182c0fb772ea7",
+          "file": "enterprise-demo.test.ts",
+          "line": 6,
+          "column": 5
+        },
+        {
+          "title": "Тест формы бесплатного демо Enterprise",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "failed",
+                  "duration": 203,
+                  "error": {
+                    "message": "Error: browserContext.newPage: Protocol error (Screencast.startVideo): Failed to open file 'C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\.playwright-artifacts-2\\4eb844bc80d3fa0fffa38ad91e7fd5be.webm' for writing: No such file or directory",
+                    "stack": "Error: browserContext.newPage: Protocol error (Screencast.startVideo): Failed to open file 'C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\.playwright-artifacts-2\\4eb844bc80d3fa0fffa38ad91e7fd5be.webm' for writing: No such file or directory"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserContext.newPage: Protocol error (Screencast.startVideo): Failed to open file 'C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\.playwright-artifacts-2\\4eb844bc80d3fa0fffa38ad91e7fd5be.webm' for writing: No such file or directory"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-24T08:37:47.229Z",
+                  "annotations": [],
+                  "attachments": []
+                },
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 2,
+                  "status": "failed",
+                  "duration": 166,
+                  "error": {
+                    "message": "Error: browserContext.newPage: Protocol error (Screencast.startVideo): Failed to open file 'C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\.playwright-artifacts-7\\2080c93835287b4e33d2bc93faee8424.webm' for writing: No such file or directory",
+                    "stack": "Error: browserContext.newPage: Protocol error (Screencast.startVideo): Failed to open file 'C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\.playwright-artifacts-7\\2080c93835287b4e33d2bc93faee8424.webm' for writing: No such file or directory"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserContext.newPage: Protocol error (Screencast.startVideo): Failed to open file 'C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\.playwright-artifacts-7\\2080c93835287b4e33d2bc93faee8424.webm' for writing: No such file or directory"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2025-08-24T08:37:48.614Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-webkit-retry1\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f48ad01fea0def76fe53-a3d267813ddfc202df86",
+          "file": "enterprise-demo.test.ts",
+          "line": 6,
+          "column": 5
+        },
+        {
+          "title": "Тест формы бесплатного демо Enterprise",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "Mobile Chrome",
+              "projectName": "Mobile Chrome",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "failed",
+                  "duration": 535,
+                  "error": {
+                    "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor",
+                    "stack": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22",
+                    "location": {
+                      "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                      "column": 22,
+                      "line": 7
+                    },
+                    "snippet": "\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                        "column": 22,
+                        "line": 7
+                      },
+                      "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n\n\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-24T08:37:47.273Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Mobile-Chrome\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Mobile-Chrome\\video.webm"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                    "column": 22,
+                    "line": 7
+                  }
+                },
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 3,
+                  "status": "failed",
+                  "duration": 549,
+                  "error": {
+                    "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor",
+                    "stack": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22",
+                    "location": {
+                      "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                      "column": 22,
+                      "line": 7
+                    },
+                    "snippet": "\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                        "column": 22,
+                        "line": 7
+                      },
+                      "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n\n\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2025-08-24T08:37:49.250Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Mobile-Chrome-retry1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Mobile-Chrome-retry1\\video.webm"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Mobile-Chrome-retry1\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                    "column": 22,
+                    "line": 7
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f48ad01fea0def76fe53-27df1aa0328eddaf4195",
+          "file": "enterprise-demo.test.ts",
+          "line": 6,
+          "column": 5
+        },
+        {
+          "title": "Тест формы бесплатного демо Enterprise",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "Mobile Safari",
+              "projectName": "Mobile Safari",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 4,
+                  "status": "failed",
+                  "duration": 228,
+                  "error": {
+                    "message": "Error: browserContext.newPage: Protocol error (Screencast.startVideo): Failed to open file 'C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\.playwright-artifacts-4\\9a5a42fced59d0a6d2eb3fb21eb740ad.webm' for writing: No such file or directory",
+                    "stack": "Error: browserContext.newPage: Protocol error (Screencast.startVideo): Failed to open file 'C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\.playwright-artifacts-4\\9a5a42fced59d0a6d2eb3fb21eb740ad.webm' for writing: No such file or directory"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserContext.newPage: Protocol error (Screencast.startVideo): Failed to open file 'C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\.playwright-artifacts-4\\9a5a42fced59d0a6d2eb3fb21eb740ad.webm' for writing: No such file or directory"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-24T08:37:47.230Z",
+                  "annotations": [],
+                  "attachments": []
+                },
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 4,
+                  "status": "failed",
+                  "duration": 170,
+                  "error": {
+                    "message": "Error: browserContext.newPage: Protocol error (Screencast.startVideo): Failed to open file 'C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\.playwright-artifacts-8\\7a375c1ad239545ce496b32b2aa69f7c.webm' for writing: No such file or directory",
+                    "stack": "Error: browserContext.newPage: Protocol error (Screencast.startVideo): Failed to open file 'C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\.playwright-artifacts-8\\7a375c1ad239545ce496b32b2aa69f7c.webm' for writing: No such file or directory"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserContext.newPage: Protocol error (Screencast.startVideo): Failed to open file 'C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\.playwright-artifacts-8\\7a375c1ad239545ce496b32b2aa69f7c.webm' for writing: No such file or directory"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2025-08-24T08:37:48.625Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Mobile-Safari-retry1\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f48ad01fea0def76fe53-e580533b80dafb5ac125",
+          "file": "enterprise-demo.test.ts",
+          "line": 6,
+          "column": 5
+        },
+        {
+          "title": "Тест формы бесплатного демо Enterprise",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "Microsoft Edge",
+              "projectName": "Microsoft Edge",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 5,
+                  "status": "failed",
+                  "duration": 558,
+                  "error": {
+                    "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor",
+                    "stack": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22",
+                    "location": {
+                      "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                      "column": 22,
+                      "line": 7
+                    },
+                    "snippet": "\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                        "column": 22,
+                        "line": 7
+                      },
+                      "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n\n\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-24T08:37:47.242Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Microsoft-Edge\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Microsoft-Edge\\video.webm"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                    "column": 22,
+                    "line": 7
+                  }
+                },
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 5,
+                  "status": "failed",
+                  "duration": 435,
+                  "error": {
+                    "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor",
+                    "stack": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22",
+                    "location": {
+                      "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                      "column": 22,
+                      "line": 7
+                    },
+                    "snippet": "\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                        "column": 22,
+                        "line": 7
+                      },
+                      "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n\n\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2025-08-24T08:37:49.462Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Microsoft-Edge-retry1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Microsoft-Edge-retry1\\video.webm"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Microsoft-Edge-retry1\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                    "column": 22,
+                    "line": 7
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f48ad01fea0def76fe53-41f472331dc0ca25d01d",
+          "file": "enterprise-demo.test.ts",
+          "line": 6,
+          "column": 5
+        },
+        {
+          "title": "Тест формы бесплатного демо Enterprise",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "Google Chrome",
+              "projectName": "Google Chrome",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 6,
+                  "status": "failed",
+                  "duration": 566,
+                  "error": {
+                    "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor",
+                    "stack": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22",
+                    "location": {
+                      "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                      "column": 22,
+                      "line": 7
+                    },
+                    "snippet": "\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                        "column": 22,
+                        "line": 7
+                      },
+                      "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n\n\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-08-24T08:37:47.251Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Google-Chrome\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Google-Chrome\\video.webm"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                    "column": 22,
+                    "line": 7
+                  }
+                },
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 6,
+                  "status": "failed",
+                  "duration": 510,
+                  "error": {
+                    "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor",
+                    "stack": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22",
+                    "location": {
+                      "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                      "column": 22,
+                      "line": 7
+                    },
+                    "snippet": "\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                        "column": 22,
+                        "line": 7
+                      },
+                      "message": "TypeError: _enterprise_demo.DocsEnterpriseDemo is not a constructor\n\n\u001b[0m \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m test(\u001b[32m'Тест формы бесплатного демо Enterprise'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page })\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mDemoPage\u001b[39m \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mDocsEnterpriseDemo\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m\n \u001b[90m  9 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Запускаем браузер и загружаем главную страницу сайта'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m() \u001b[33m=>\u001b[39m {\n \u001b[90m 10 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[33mDemoPage\u001b[39m\u001b[33m.\u001b[39mloadPage()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts:7:22\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2025-08-24T08:37:49.268Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Google-Chrome-retry1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Google-Chrome-retry1\\video.webm"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Никита\\ts_projects\\pet2\\test-results\\enterprise-demo-Тест-формы-бесплатного-демо-Enterprise-Google-Chrome-retry1\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Никита\\ts_projects\\pet2\\tests\\enterprise-demo.test.ts",
+                    "column": 22,
+                    "line": 7
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f48ad01fea0def76fe53-31cd5fbc7da4deb9dc29",
+          "file": "enterprise-demo.test.ts",
+          "line": 6,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-08-24T08:37:46.494Z",
+    "duration": 30756.817,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 7,
+    "flaky": 0
+  }
+}

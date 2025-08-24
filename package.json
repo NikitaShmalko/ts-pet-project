@@ -1,0 +1,43 @@
+{
+  "name": "playwright-allure-typescript",
+  "version": "1.0.0",
+  "description": "Playwright tests with Allure reporting and TypeScript",
+  "scripts": {
+    "test": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:allure": "playwright test --headed && npm run allure:generate",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results",
+    "allure:clear": "rimraf allure-results allure-report",
+    "codegen": "playwright codegen",
+    "install:browsers": "playwright install --with-deps",
+    "lint": "eslint tests/ pages/ helpers/ --ext .ts",
+    "lint:fix": "eslint tests/ pages/ helpers/ --ext .ts --fix",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "allure",
+    "typescript",
+    "e2e",
+    "testing"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "allure-commandline": "^2.24.0",
+    "allure-playwright": "^2.9.2",
+    "eslint": "^8.45.0",
+    "rimraf": "^5.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
